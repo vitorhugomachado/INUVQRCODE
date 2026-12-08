@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      @font-face {
+        font-family: "DM Sans";
+        font-style: normal;
+        font-weight: 100 1000;
+        src: url("/fonts/dm-sans-latin-var.woff2") format("woff2");
+      }
+
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        margin: 0;
+        overflow: hidden;
+        background: #0047cc;
+      }
+
+      .stage {
+        position: relative;
+        width: 1200px;
+        height: 630px;
+      }
+
+      .stage > img {
+        position: absolute;
+        inset: 0;
+        display: block;
+        width: 1200px;
+        height: 630px;
+      }
+
+      .patch {
+        position: absolute;
+        top: 566px;
+        left: 320px;
+        width: 146px;
+        height: 26px;
+        background: #0047cc;
+      }
+
+      .number {
+        position: absolute;
+        top: 570px;
+        left: 321px;
+        color: #fff;
+        font-family: "DM Sans", Arial, sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        line-height: 16px;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stage">
+      <img src="/brand/og-inuv-700.jpg" alt="" />
+      <div class="patch"></div>
+      <div class="number">(44) 92005-1446</div>
+    </div>
+  </body>
+</html>
